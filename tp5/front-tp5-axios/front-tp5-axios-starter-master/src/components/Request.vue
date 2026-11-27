@@ -9,7 +9,7 @@
         <p>
             {{activity.activity}}
         </p>
-        <hr />
+
         <div class="participants">
             <p>
                 You can do this with {{activity.participants}} participants

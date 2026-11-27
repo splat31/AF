@@ -1,0 +1,14 @@
+# Dépendances Node.js
+node_modules/
+**/node_modules/
+
+# Fichiers générés
+dist/
+**/dist/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+tp3/TP3_Composants_Starter_2026/node_modules/.bin/nanoid
+tp3/TP3_Composants_Starter_2026/node_modules/.bin/nanoid.cmd
+tp3/TP3_Composants_Starter_2026/node_modules/.bin/nanoid
